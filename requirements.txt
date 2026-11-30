@@ -1,0 +1,4 @@
+# PSR Audit Engine — Python 3.10+ (tested on 3.11)
+numpy>=1.24
+matplotlib>=3.6          # figures 3, 5, 6 and the Chinese figure set
+python-docx>=0.8.11      # rebuilds the manuscript .docx
