@@ -118,7 +118,7 @@ PSR audits how fragile a theory is in the face of data. It is **not** a causal t
 
 ---
 
-## Licence.
+## Licence
 
 Text, figures and data: **CC BY 4.0** — see [`LICENSE`](LICENSE). Code: **MIT on request**, no conditions; open an issue and it will be relicensed.
 
