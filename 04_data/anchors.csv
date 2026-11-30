@@ -1,0 +1,9 @@
+PSR preprint package — anchor independence table
+Note: independence scores apply the five criteria of Table 1 item by item and average them (0-1; higher = more independent of the audited model itself).
+id,source,year,role,independence_score,cuts_used,note
+A1,"Yazıcı & Bardakçı, Eurasian J Med 2023;55(Suppl 1):S75-S81",2023,λ interval (relapse risk factors),0.70,V1-V4,partly same provenance as A2 (both from smoking/substance relapse literature)
+A2,"Hughes, Peters & Naud, Addict Behav 2008;33(12):1516-1520",2008,λ interval (annual relapse after one year abstinent),1.00,V1-V4,independent of the model
+A3,"Rosen et al., Addiction 2018;113(5):805-816",2018,λ interval (decay of medication benefit),1.00,V1-V4,independent of the model
+A4,"Elfeki, Abdallah, Leggio & Singal, J Addict Med 2023;17(2):e119-e128",2023,λ interval (AUD management and liver outcomes),0.80,V1-V4,intervention-type anchor; does not constrain natural history directly
+A5,"Vafaie & Kober, JAMA Psychiatry 2022;79(7):641-650",2022,λ multiplier / upper bound (cue reactivity-relapse),0.90,V5,uncorrected OR 2.05 (1.94-2.15); trim-and-fill corrected OR 1.31 (1.25-1.38), corrected value used as the main cut
+A6,"Roehrs, Sibai & Roth, Pharmacol Biochem Behav 2021;203:173153",2021,λ upper bound (sleep disturbance-relapse),0.50,V6,cocaine 12-month OR 1.3-1.6 (n = 7,168) is that review's transcription; no clean HR meta-analysis, so downgraded to a transcribed interval
