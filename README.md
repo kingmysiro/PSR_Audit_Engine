@@ -1,5 +1,4 @@
 # PSR Audit Engine
-
 **What this is.** Code, figures and data for the paper *Prediction Survival Rate as a Transferable Audit Procedure for Theoretical Commitments: Four Demonstrations and the Boundaries of Value* (Yuqing Zhang, independent researcher, 2026) — a reportable audit procedure for how much of a formal theory's prediction actually survives once its parameters are constrained by published effect sizes that are independent of the model.
 
 **Reproduce (20 seconds).** `pip install numpy matplotlib` once, then:
@@ -12,7 +11,8 @@ It re-runs the criterion-layer calibration behind Table 6 (400,000 simulations, 
 
 **Cite.**
 
-> Zhang, Y. (2026). *Prediction Survival Rate as a Transferable Audit Procedure for Theoretical Commitments: Four Demonstrations and the Boundaries of Value* [Preprint]. OSF Preprints. DOI pending. ORCID 0009-0005-0488-2965.
+> > Zhang, Y. (2026). *Prediction Survival Rate as a Transferable Audit Procedure for Theoretical Commitments: Four Demonstrations and the Boundaries of Value* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24738002
+
 
 ---
 
